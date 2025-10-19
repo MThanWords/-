@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网页模板装修师招募令</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .poster-gradient {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .highlight-card {
+             background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+        }
+        .card {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .icon {
+            width: 1.5rem;
+            height: 1.5rem;
+            margin-right: 0.75rem;
+        }
+    </style>
+</head>
+<body class="poster-gradient min-h-screen py-10 px-4">
+
+    <!-- 海报主容器 -->
+    <main class="max-w-3xl mx-auto bg-white/80 backdrop-blur-sm rounded-2xl shadow-2xl overflow-hidden">
+        <div class="p-8 md:p-12">
+
+            <!-- 1. 主标题区域 -->
+            <header class="text-center mb-8">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-slate-800 tracking-wide">网页模板装修师招募令</h1>
+                <p class="mt-4 text-lg md:text-xl text-slate-600">线上兼职，轻松上手，即刻开启你的副业之旅！</p>
+            </header>
+
+            <!-- 2. 核心亮点 -->
+            <section class="highlight-card text-white p-6 rounded-xl text-center shadow-lg mb-10 transform hover:scale-105 transition-transform duration-300">
+                <h2 class="text-2xl md:text-3xl font-bold">70元 / 套</h2>
+                <p class="mt-2 text-base md:text-lg font-medium opacity-90">多劳多得，上不封顶，按套结算，绝不拖欠！</p>
+            </section>
+
+            <!-- 3. 工作详情网格 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                <!-- 3.1 工作内容 -->
+                <div class="card p-6 rounded-lg shadow-md">
+                    <div class="flex items-center">
+                        <svg class="icon text-sky-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25A2.25 2.25 0 015.25 3h4.5M12 3v13.5" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-slate-700">工作内容</h3>
+                    </div>
+                    <p class="mt-4 text-slate-600">无需代码，无需底层设计，你只需按照我们清晰的规范文档，完成网站模板的“装修”即可。</p>
+                    <ul class="mt-4 space-y-2 list-disc list-inside text-slate-600">
+                        <li>配置首页、产品页等6大基础页面。</li>
+                        <li>按规范添加Banner、表单等至少8个模块。</li>
+                        <li>上传并统一产品、新闻等图片风格与比例。</li>
+                        <li>确保整体设计风格统一，页面布局清晰。</li>
+                    </ul>
+                </div>
+
+                <!-- 3.2 我们希望你 -->
+                <div class="card p-6 rounded-lg shadow-md">
+                    <div class="flex items-center">
+                        <svg class="icon text-amber-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-slate-700">我们希望你</h3>
+                    </div>
+                    <ul class="mt-4 space-y-2 list-disc list-inside text-slate-600">
+                        <li><strong>有耐心，够细心：</strong>能严格按规范操作，注重细节。</li>
+                        <li><strong>有审美：</strong>具备基本设计感，能让页面协调美观。</li>
+                        <li><strong>有责任心：</strong>能按时交付，保证工作质量。</li>
+                    </ul>
+                    <p class="mt-4 text-sm font-semibold text-blue-600 bg-blue-100 p-3 rounded-lg">
+                        <span class="font-bold">[加分项]</span> 设计或相关专业学生，有网页搭建或平面设计经验者更佳！
+                    </p>
+                </div>
+                
+                <!-- 3.3 你将获得 (合并到一列，使其更突出) -->
+                <div class="card p-6 rounded-lg shadow-md lg:col-span-2">
+                     <div class="flex items-center">
+                        <svg class="icon text-emerald-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a8.25 8.25 0 01-16.5 0v-8.25a8.25 8.25 0 0116.5 0z" />
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15.75a3.75 3.75 0 003.75-3.75V4.5a3.75 3.75 0 00-7.5 0v7.5A3.75 3.75 0 0012 15.75z" />
+                        </svg>
+                        <h3 class="text-xl font-bold text-slate-700">你将获得</h3>
+                    </div>
+                    <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-600">
+                        <p><strong>明确的报酬：</strong>按套结算，做得越多，赚得越多。</p>
+                        <p><strong>极大的灵活性：</strong>纯线上工作，不限地点，自由安排时间。</p>
+                        <p><strong>清晰的指引：</strong>提供完整操作文档，让你轻松上手。</p>
+                        <p><strong>宝贵的经验：</strong>接触真实B2B网站项目，为你的履历加分。</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 4. 如何加入我们 -->
+            <footer class="text-center mt-10 pt-8 border-t border-slate-200">
+                <h3 class="text-2xl font-bold text-slate-800">别让你的才华埋没！</h3>
+                <p class="mt-2 text-slate-600">立即联系我们，开启你的线上兼职之旅！</p>
+                <div class="mt-6 inline-block p-4 bg-white rounded-lg shadow-inner">
+                    <!-- 使用占位图服务生成一个二维码图片 -->
+                    <img src="C:\Users\x\Desktop\33b8d54d414bb22c0e77cee6f52035a7.jpg" alt="微信二维码" class="mx-auto rounded-md">
+                </div>
+                <p class="mt-2 text-sm text-slate-500">[请在此处放置你的微信二维码或联系方式]</p>
+            </footer>
+
+        </div>
+    </main>
+    
+</body>
+</html>
